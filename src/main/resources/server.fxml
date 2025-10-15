@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="500" prefWidth="400" style="-fx-background-color: #84f086;" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/25" fx:controller="org.example.ServerController">
+
+    <children>
+        <TextArea fx:id="txtAreaServer" editable="false" layoutX="20" layoutY="20" prefHeight="400" prefWidth="360" wrapText="true" />
+
+        <TextField fx:id="txtServerMessage" layoutX="20" layoutY="440" prefWidth="260" promptText="Type a message" />
+
+        <Button layoutX="300" layoutY="440" onAction="#onSend" prefWidth="80" text="Send" />
+    </children>
+</AnchorPane>
